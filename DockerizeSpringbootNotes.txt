@@ -1,0 +1,46 @@
+ Practical Implementation
+ =========================
+ use the existing Spring Boot project:
+
+SB_Class20_DockerizeSpringbootAPP
+
+Step 1: Generate JAR
+Open CMD in the project directory and execute:
+
+mvn clean package
+
+
+Step 2: Create Dockerfile
+Create a file named Dockerfile in the project root directory.
+
+Step 3: Build Docker Image
+Execute from the project root directory:
+
+docker build -t employee-app .
+
+
+Step 4: Run Docker Container
+
+docker run -p 8080:8080 employee-app
+
+
+Step 5: Verify Application
+
+Open: http://localhost:8080
+
+6. Docker Environment Setup (Without Docker Desktop)
+
+Since Docker CLI and WSL are not currently installed, we need to configure the Docker environment first.
+Step	Task
+1	Install WSL2
+2	Install Ubuntu
+3	Install Docker Engine inside Ubuntu
+4	Verify Docker installation
+5	Dockerize the Spring Boot application
+
+Important
+-> WSL2 provides a Linux environment on Windows.
+-> Ubuntu provides the Linux distribution.
+-> Docker Engine builds and runs containers.
+-> Docker Desktop is not mandatory for this setup.
+Expected Result: Successfully run the existing Spring Boot application inside a Docker container without installing Docker Desktop.
